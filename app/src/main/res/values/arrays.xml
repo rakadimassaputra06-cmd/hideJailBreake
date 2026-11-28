@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="xposed_scope">
+        <item>me.weishu.kernelsu</item>
+        <item>com.resukisu.manager</item>
+        <item>com.sukisu.ultra</item>
+        <item>com.rifsxd.ksunext</item>
+    </string-array>
+</resources>
